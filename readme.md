@@ -7,3 +7,4 @@
 [Suman_Kalyan](https://github.com/sumasaho/Capstone-Project_Suman)
 [Pranati Sahoo](https://github.com/pransahocisco/Netpluse1)
 [Jagadeesh Kudikala](https://github.com/jagadeesh0015/simplilear_capstone_project)
+[Rohan Gupta](https://github.com/rohangupta2/NetPulse-Capstone)
